@@ -209,15 +209,15 @@ If loser, they are ejected in a random direction from GOAL's perimeter a distanc
 move parallel to the Y0 or Y1 axis while moving down to Z1 value
 4. if inside two axes confines (a double); qed  GAME < X0, Y0 < GAME < Y1, and Z0 < GAME < z1
 only move parallel to the Y0 or Y1 axis   this will make your path a right angle to one of the GOAL’s sides
-					|	                   |
-		 G0   |         G1         |      G2
+          |                    |
+     G0   |         G1         |      G2
 ----------|--------------------|--------------- Y0
-					|		                 |
-		 G3   |         G4         |      G5
-					|		                 |
+          |		               |
+     G3   |         G4         |      G5
+		  |		               |
 ----------|--------------------|--------------- Y1
-		 G6   |         G7         |      G8
-					 X0                   X1
+	 G6   |         G7         |      G8
+		 X0                   X1
 
 G0, G2, G3, G5, G6, and G8 are out of any axis confine
 G3, G5, G6, and G8 are in a single axis confine
